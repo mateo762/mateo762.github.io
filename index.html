@@ -1,457 +1,475 @@
 <!DOCTYPE html>
-<html lang="zxx" class="no-js">
-
+<html lang="en">
 <head>
-	<!-- Mobile Specific Meta -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-	<!-- Favicon-->
-	<link rel="shortcut icon" href="img/favicon-16.png">
-	<!-- Author Meta -->
-	<meta name="author" content="Mateo Echeverry">
-	<!-- Meta Description -->
-	<meta name="description" content="A personal website built and deployed by Mateo Echeverry.">
-	<!-- Meta Keyword -->
-	<meta name="keywords" content="portfolio">
-	<!-- meta character set -->
-	<meta charset="UTF-8">
-	<!-- Site Title -->
-	<title>Mateo Echeverry</title>
-
-	<link href="https://fonts.googleapis.com/css?family=Poppins:100,200,400,300,500,600,700" rel="stylesheet">
-	<!--
-			CSS
-			============================================= -->
-	<link rel="stylesheet" href="css/linearicons.css">
-	<link rel="stylesheet" href="css/font-awesome.min.css">
-	<link rel="stylesheet" href="css/bootstrap.css">
-	<link rel="stylesheet" href="css/magnific-popup.css">
-	<link rel="stylesheet" href="css/jquery-ui.css">
-	<link rel="stylesheet" href="css/nice-select.css">
-	<link rel="stylesheet" href="css/animate.min.css">
-	<link rel="stylesheet" href="css/owl.carousel.css">
-	<link rel="stylesheet" href="css/main.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mateo Echeverry Hoyos · Cloud &amp; AI Architect</title>
+  <meta name="description" content="Mateo Echeverry Hoyos is a Cloud and AI Architect at Microsoft in Brussels, building secure Azure infrastructure and generative AI systems for public-sector and enterprise clients.">
+  <meta name="author" content="Mateo Echeverry Hoyos">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mateo Echeverry Hoyos · Cloud &amp; AI Architect">
+  <meta property="og:description" content="Secure AI systems for organisations that cannot afford mistakes. Azure architecture, generative AI with document-level access control, and live demos you can try.">
+  <meta property="og:url" content="https://mateo762.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Mateo Echeverry Hoyos · Cloud &amp; AI Architect">
+  <meta name="twitter:description" content="Secure AI systems for organisations that cannot afford mistakes.">
+  <meta name="theme-color" content="#0d0b09">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d0b09'/%3E%3Ccircle cx='20' cy='44' r='5' fill='%23e8a04c'/%3E%3Ccircle cx='44' cy='20' r='5' fill='%23f5efe6'/%3E%3Cpath d='M20 44 L44 20' stroke='%23e8a04c' stroke-width='3'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
-	<header id="header">
-		<div class="container main-menu">
-			<div class="row align-items-center justify-content-between d-flex">
-				<div class id="logo">
-					<!-- <a href="/"><h3>H. Jansma </h3></a> -->
-					<img src="img/logo.png" />
-				</div>
-				<nav id="nav-menu-container">
-					<ul class="nav-menu">
-						<li><a href="index.html">
-								<h4>Home</h4>
-							</a></li>
-						<li><a href="#about">
-								<h4>About</h4>
-							</a></li>
-						<li><a href="#interests">
-								<h4>Interests</h4>
-							</a></li>
-						<li><a href="#portfolio">
-								<h4>Portfolio</h4>
-							</a></li>
-						<li><a href="#platforms">
-								<h4>Platforms</h4>
-							</a></li>
-						<li><a href="reports/CV.pdf" target="_blank">
-								<h4>CV</h4>
-							</a></li>
-					</ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="cursor-glow" aria-hidden="true"></div>
 
-				</nav><!-- #nav-menu-container -->
-			</div>
-		</div>
-	</header><!-- #header -->
-	<!-- start banner Area -->
-	<section class="banner-area">
-		<div class="container">
-			<div class="row fullscreen align-items-center justify-content-between">
-				<div class="col-lg-6 col-md-6 col-xs-6 banner-left">
-					<h5>I am</h5>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Mateo Echeverry Hoyos, back to top">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+      <span class="brand-text">Mateo Echeverry</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#work">Work</a>
+      <a href="#demos">Live demos</a>
+      <a href="#journey">Journey</a>
+      <a href="#archive">Archive</a>
+      <a href="#skills">Skills</a>
+      <a class="nav-cta" href="#contact">Contact</a>
+    </nav>
+  </header>
 
-					<h2 class="mt-10 mb-20">Mateo Echeverry Hoyos</h2>
-					<p>
-						Contemplative coder and analyst. Inspired by tough problems.
-					</p>
-					<a href="#portfolio" class="primary-btn text-uppercase mb-20">My Projects</a>
-				</div>
-				<div class="col-lg-6 col-md-6 col-xs-6 banner-right align-self-center">
-					<img src="img/ReadyPlayerMe-Avatar.png" class="img-fluid">
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- End banner Area -->
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <canvas class="hero-canvas" id="hero-canvas" aria-hidden="true"></canvas>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <p class="eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span> Cloud &amp; AI Architect · Brussels, Belgium</p>
+        <h1 class="hero-title reveal" id="hero-title">
+          Mateo<br>
+          <span class="hero-title-accent">Echeverry</span> Hoyos
+        </h1>
+        <p class="hero-role reveal" aria-label="Roles: Cloud Solution Architect, generative AI builder, secure systems designer">
+          <span class="hero-role-prefix" aria-hidden="true">I work as a</span>
+          <span class="typed" id="typed" aria-hidden="true">Cloud Solution Architect</span><span class="typed-caret" aria-hidden="true"></span>
+        </p>
+        <p class="hero-lede reveal">
+          I build secure AI systems for organisations that cannot afford mistakes:
+          hybrid Azure platforms for Europe's border IT, generative AI that only
+          reads what each user is authorised to see, and cloud architecture that
+          holds up under real scrutiny.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="https://mateo762.github.io/ai-demos/">Try the live AI demos <span aria-hidden="true">→</span></a>
+          <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        </div>
+        <ul class="hero-facts reveal" aria-label="Quick facts">
+          <li><strong>Microsoft</strong><span>Cloud Solution Architect, Data &amp; AI, since Feb 2024</span></li>
+          <li><strong>Public sector</strong><span>EU agency and defence-grade AI work</span></li>
+          <li><strong>4 languages</strong><span>Spanish and French native, English C1, Italian B2</span></li>
+        </ul>
+      </div>
+      <a class="scroll-hint" href="#work" aria-label="Scroll down to selected work">
+        <span>Selected work</span>
+        <span class="scroll-hint-line" aria-hidden="true"></span>
+      </a>
+    </section>
 
-	<!-- Start home-about Area -->
-	<section class="home-about-area section-gap">
-		<div id="about" class="container">
-			<div class="row align-items-center justify-content-between personal-details">
-				<h1 class="text-uppercase">ABout me</h1>
-				<br>
-				<br>
-				<br>
-				<blockquote class="generic-blockquote">
-					<p class="fz-18" style="line-height:1.5em;">
-						As a Computer Engineering student at the Polytechnic University of Madrid (UPM), I have gained a
-						comprehensive understanding of computer science and engineering principles. In addition, during
-						my academic exchange year at the Swiss Federal Institute of Technology Lausanne (EPFL), I have
-						enriched my knowledge and skills in the fields of artificial intelligence, computer vision, and
-						natural language processing through courses in the Master's in Data Science program.
-					</p>
-					<p class="fz-18" style="line-height:1.5em;">
-						In the future, I hope to use my skills and knowledge to make a positive impact on the world by
-						applying computer vision and natural language processing to solve real-world problems. For
-						example, I am interested in using computer vision to improve the accuracy of medical diagnoses,
-						to create safer transportation systems, and to protect wildlife. I am also interested in using
-						natural language processing to improve the efficiency of business operations, to make it easier
-						for people to access information, and to facilitate communication between individuals who speak
-						different languages. I believe that by leveraging the power of technology, we can make a
-						difference and create a better future for all.
-					</p>
+    <!-- ================= SELECTED WORK ================= -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="section-head reveal">
+        <p class="section-kicker">01 · Selected work</p>
+        <h2 id="work-title">Systems where <em>trust</em> is the feature</h2>
+        <p class="section-intro">
+          Nearly three years at Microsoft designing Azure infrastructure and AI
+          solutions for public-sector and enterprise clients. The sensitive
+          projects stay high level here, on purpose.
+        </p>
+      </div>
 
-				</blockquote>
-			</div>
-		</div>
-	</section>
-	<!-- End home-about Area -->
+      <div class="work-grid">
+        <article class="work-card work-card-wide reveal">
+          <div class="work-card-top">
+            <span class="work-index" aria-hidden="true">A</span>
+            <span class="work-org">eu-LISA · EU agency</span>
+          </div>
+          <h3>Hybrid cloud for the Entry/Exit System</h3>
+          <p>
+            Architecture for the large-scale IT systems behind the Schengen
+            border. As on-premises capacity reached its limits, I designed a
+            hybrid on-premises and Azure platform with Terraform, Kubernetes
+            and virtual machines, so deployments became automated and
+            repeatable instead of manual and fragile.
+          </p>
+          <ul class="tags" aria-label="Technologies">
+            <li>Azure</li><li>Hybrid cloud</li><li>Terraform</li><li>Kubernetes</li><li>VMs</li>
+          </ul>
+        </article>
 
-	<div clss="container">
-		<hr>
-	</div>
-	<!-- Start services Area -->
-	<section class="services-area section-gap">
-		<div id="interests" class="container">
-			<div class="row d-flex justify-content-center">
-				<div class="menu-content  col-lg-7">
-					<div class="title text-center">
-						<h1 class="mb-10">Areas of Interest</h1>
-						<p> Take a look at some of the things I love working on.
-					</div>
-				</div>
-			</div>
-			<div class="row">
+        <article class="work-card reveal">
+          <div class="work-card-top">
+            <span class="work-index" aria-hidden="true">B</span>
+            <span class="work-org">NATO</span>
+          </div>
+          <h3>Generative AI for highly sensitive information</h3>
+          <p>
+            A secure in-house AI assistant built on Azure AI Foundry, with
+            per-user access control so the model only ever uses documents each
+            person is authorised to see. Managed Identities and Azure security
+            services keep identity at the centre of the design.
+          </p>
+          <ul class="tags" aria-label="Technologies">
+            <li>Azure AI Foundry</li><li>RAG</li><li>Access control</li><li>Managed Identities</li>
+          </ul>
+        </article>
 
-				<div class="col-lg-4 col-md-6">
-					<div class="single-services">
-						<span class="lnr lnr-graduation-hat"></span>
-						<a>
-							<h4>Machine Learning</h4>
-						</a>
-						<p>
-							I am passionate about learning the theory that is pushing the cutting edge of ML.
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-4 col-md-6">
-					<div class="single-services">
-						<span class="lnr lnr-bubble"></span>
-						<a>
-							<h4>NLP</h4>
-						</a>
-						<p>
-							I want to give computers the ability to understand text the same way we can.
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-4 col-md-6">
-					<div class="single-services">
-						<span class="lnr lnr-eye"></span>
-						<a>
-							<h4>Computer Vision</h4>
-						</a>
-						<p>
-							I enjoy creating models using deep learning algorithms.
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-4 col-md-6">
-					<div class="single-services">
-						<span class="lnr lnr-laptop-phone"></span>
-						<a>
-							<h4>Software Engineering</h4>
-						</a>
-						<p>
-							I am dedicated to developing valuable and useful software applications.
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-4 col-md-6">
-					<div class="single-services">
-						<span class="lnr lnr-chart-bars"></span>
-						<a>
-							<h4>Data Analytics</h4>
-						</a>
-						<p>
-							I love telling a story. Getting to the heart of a problem and coming up with a solution.
-						</p>
-					</div>
-				</div>
-				<div class="col-lg-4 col-md-6">
-					<div class="single-services">
-						<span class="lnr lnr-layers"></span>
-						<a>
-							<h4>Data Mining</h4>
-						</a>
-						<p>
-							Data mining helps organizations extract valuable insights from large data sets.
-						</p>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- End services Area -->
+        <article class="work-card reveal">
+          <div class="work-card-top">
+            <span class="work-index" aria-hidden="true">C</span>
+            <span class="work-org">Belgian news media</span>
+          </div>
+          <h3>News articles that read themselves aloud</h3>
+          <p>
+            Text-to-speech for news articles inside mobile apps, built with
+            Azure AI services for Belgian news media groups. Journalism you
+            can listen to on the train, generated at publishing speed.
+          </p>
+          <ul class="tags" aria-label="Technologies">
+            <li>Azure AI services</li><li>Text-to-speech</li><li>Mobile apps</li>
+          </ul>
+        </article>
 
+        <article class="work-card reveal">
+          <div class="work-card-top">
+            <span class="work-index" aria-hidden="true">D</span>
+            <span class="work-org">Client enablement</span>
+          </div>
+          <h3>Talks and hands-on workshops</h3>
+          <p>
+            Sessions for client companies on Azure, AI, cloud infrastructure
+            and security. Less slideware, more building: teams leave with
+            something running and a clear mental model of why it works.
+          </p>
+          <ul class="tags" aria-label="Topics">
+            <li>Azure</li><li>AI</li><li>Cloud infrastructure</li><li>Security</li>
+          </ul>
+        </article>
+      </div>
+    </section>
 
+    <!-- ================= LIVE DEMOS ================= -->
+    <section class="section section-alt" id="demos" aria-labelledby="demos-title">
+      <div class="section-head reveal">
+        <p class="section-kicker">02 · Live demos</p>
+        <h2 id="demos-title">Do not take my word for it. <em>Click something.</em></h2>
+        <p class="section-intro">
+          Three working demos I built and published, running entirely in your
+          browser. The code is public too, so you can read exactly how they work.
+        </p>
+      </div>
 
+      <div class="demo-grid">
+        <a class="demo-card reveal" href="https://mateo762.github.io/ai-demos/#rag">
+          <span class="demo-visual demo-visual-rag" aria-hidden="true">
+            <span class="demo-line w70"></span><span class="demo-line w45"></span>
+            <span class="demo-line w85"></span><span class="demo-cite">[1]</span>
+          </span>
+          <span class="demo-body">
+            <span class="demo-name">RAG Document Q&amp;A</span>
+            <span class="demo-desc">Ask questions over documents and get answers with citations you can verify, chunk by chunk.</span>
+            <span class="demo-link">Open the demo <span aria-hidden="true">→</span></span>
+          </span>
+        </a>
 
-	<hr>
+        <a class="demo-card reveal" href="https://mateo762.github.io/ai-demos/#agent">
+          <span class="demo-visual demo-visual-agent" aria-hidden="true">
+            <span class="demo-node n1"></span><span class="demo-node n2"></span>
+            <span class="demo-node n3"></span><span class="demo-node n4"></span>
+          </span>
+          <span class="demo-body">
+            <span class="demo-name">AI Agent with Tool Use</span>
+            <span class="demo-desc">An agent that plans, calls tools step by step, and shows its full trace before answering.</span>
+            <span class="demo-link">Open the demo <span aria-hidden="true">→</span></span>
+          </span>
+        </a>
 
+        <a class="demo-card reveal" href="https://mateo762.github.io/ai-demos/#doc">
+          <span class="demo-visual demo-visual-doc" aria-hidden="true">
+            <span class="demo-json">{ }</span>
+            <span class="demo-line w55"></span><span class="demo-line w75"></span>
+          </span>
+          <span class="demo-body">
+            <span class="demo-name">Document Intelligence</span>
+            <span class="demo-desc">Invoices and contracts turned into structured JSON, with the risky clauses flagged.</span>
+            <span class="demo-link">Open the demo <span aria-hidden="true">→</span></span>
+          </span>
+        </a>
+      </div>
 
-	<!-- Start recent-blog Area -->
-	<section class="recent-blog-area section-gap">
-		<div id="portfolio" class="container">
-			<div class="row justify-content-center">
-				<div class="col-md-8 pb-30 header-text">
-					<h1>My Latest Projects</h1>
-					<p>
-						Take a look at my recent work.
-					</p>
-				</div>
-			</div>
-			<div class="row justify-content-between">
-				<div class="single-recent-blog col-lg-5 col-md-6 ">
-					<div class="thumb">
-						<a href="https://mateo762.github.io/ada-project/" target="_blank">
-							<img class="f-img img-fluid" src="img/scarlett.jpg" alt="">
-						</a>
-					</div>
-					<div class="bottom d-flex justify-content-between align-items-center flex-wrap">
-						<div class="meta">
-							Dec, 2022
-						</div>
-					</div>
-					<a href="https://mateo762.github.io/ada-project/" target="_blank">
-						<h4>Behind the Silver Screen: Examining Gender Inequality in the Film Industry</h4>
-					</a>
-					<p>
-						This data story analyzes the representation of female characters in the film industry and examines the impact of the "Smurfette principle," in which media tends to feature a disproportionate number of male characters compared to female characters. The story uses data on film and cast, as well as film summaries, to compare the representation of male and female characters and actors and actresses in terms of popularity and the types of roles they play. It discusses the potential impacts of underrepresentation of women in film on societal attitudes towards women and the importance of improving representation in the industry.
-					</p>
-					<div class="d-md-none text-center mb-5">
-							<a href="https://github.com/epfl-ada/ada-2022-project-evencoolerteamname2022" target="_blank"
-								class="primary-btn text-uppercase">View code</a>
-					</div>
-				</div>
+      <p class="demo-code reveal">
+        Prefer reading code?
+        <a href="https://github.com/mateo762/ai-demos">github.com/mateo762/ai-demos</a>
+      </p>
+    </section>
 
-				<div class="single-recent-blog col-lg-5 col-md-6 mb-5">
-					<div class="thumb">
-						<a href="reports/ReportRoads.pdf" target="_blank">
-							<img class="f-img img-fluid" src="img/satImage_097.png" alt="">
-						</a>
-					</div>
-					<div class="bottom d-flex justify-content-between align-items-center flex-wrap">
-						<div class="meta">
-							Dec, 2022
-						</div>
-					</div>
-					<a href="reports/ReportRoads.pdf" target="_blank">
-						<h4>Applying U-Net for Road Segmentation in Satellite Imagery</h4>
-					</a>
-					<p>
-						This publication describes the use of a convolutional neural network (CNN) called U-Net to
-						segment roads in satellite images. We preprocess the data by applying data augmentation
-						techniques and dividing the images into smaller patches, which are then used to train the U-Net
-						model. The model is evaluated using various metrics, including accuracy and F1 score, and is
-						found to achieve an accuracy of 94.5% on the test set. We also perform an error analysis to
-						identify areas for improvement. The results suggest that the U-Net model is a promising approach
-						for this task.</p>
-					<div class="d-md-none text-center">
-							<a href="https://github.com/mateo762/unet-road-segmentation" target="_blank"
-								class="primary-btn text-uppercase">View code</a>
-					</div>
-				</div>
-			</div>
-			<div class="d-none d-md-block mb-5">
-				<div class="row justify-content-between">
-					<div class="single-recent-blog col-lg-5 col-md-6">
-						<a href="https://github.com/epfl-ada/ada-2022-project-evencoolerteamname2022" target="_blank"
-							class="primary-btn text-uppercase">View code</a>
-					</div>
-					<div class="single-recent-blog col-lg-5 col-md-6">
-						<a href="https://github.com/mateo762/unet-road-segmentation" target="_blank"
-							class="primary-btn text-uppercase">View code</a>
-					</div>
-				</div>
-			</div>
-			<div class="row justify-content-between">
-				<div class="single-recent-blog col-lg-5 col-md-6 mt-5">
-					<div class="thumb">
-						<a href="reports/ReportHiggs.pdf" target="_blank">
-							<img class="f-img img-fluid" src="img/higgsboson.png" alt="">
-						</a>
-					</div>
-					<div class="bottom d-flex justify-content-between align-items-center flex-wrap">
+    <!-- ================= JOURNEY ================= -->
+    <section class="section" id="journey" aria-labelledby="journey-title">
+      <div class="section-head reveal">
+        <p class="section-kicker">03 · The journey</p>
+        <h2 id="journey-title">Madrid, Lausanne, Madrid, Leuven, <em>Brussels</em></h2>
+        <p class="section-intro">
+          Computer engineering in Madrid, data science research in Lausanne,
+          trading algorithms back in Madrid, an AI master's in Leuven, and
+          then Microsoft in Brussels. Each stop changed what I build.
+        </p>
+      </div>
 
-						<div class="meta">
-							Oct, 2022
-						</div>
-					</div>
-					<a href="reports/ReportHiggs.pdf" target="_blank">
-						<h4>Regularized Logistic Regression for Higgs Boson Detection in Particle Physics</h4>
-					</a>
-					<p>
-						This publication describes a machine learning model based on regularized logistic regression
-						that was developed to perform binary classification for the detection of Higgs boson production
-						at CERN. The model was trained on a dataset consisting of 250,000 samples, each described by 30
-						features, and achieved an accuracy of 79%. My teammates and I also outlined a process for
-						handling missing data, removing correlated features, and standardizing the remaining features in
-						order to improve model performance.
-					</p>
-					<div class="d-md-none text-center">
-							<a href="https://github.com/mateo762/logistic-regression-higgs-boson" target="_blank"
-								class="primary-btn text-uppercase">View code</a>
-					</div>
-				</div>
+      <ol class="timeline">
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="timeline-years">2019 to 2023</span>
+            <span class="timeline-place">Madrid</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Bachelor's in Computer Engineering</h3>
+            <p class="timeline-org">Universidad Politécnica de Madrid</p>
+            <p>The foundation: algorithms, systems, and a first taste of machine learning that never really left.</p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="timeline-years">2022 to 2023</span>
+            <span class="timeline-place">Lausanne</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Exchange year and research at EPFL</h3>
+            <p class="timeline-org">Master's in Data Science (exchange) · Research Assistant, EPFL Data Science Lab, Jan to Jun 2023</p>
+            <p>
+              Research on recommender systems and algorithmic amplification:
+              how platforms quietly shape what people see. I built an
+              interactive visual blog post on the topic and contributed to
+              audits and policy discussions.
+            </p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="timeline-years">Jun to Sep 2023</span>
+            <span class="timeline-place">Madrid</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Data Scientist, YIO Technologies</h3>
+            <p class="timeline-org">Fintech, Madrid</p>
+            <p>
+              Tuned a futures trading algorithm and helped build a real-time
+              trading bot integrating the Binance and Bybit APIs. Milliseconds
+              matter when money is moving.
+            </p>
+          </div>
+        </li>
+        <li class="timeline-item reveal">
+          <div class="timeline-meta">
+            <span class="timeline-years">2023 to 2024</span>
+            <span class="timeline-place">Leuven</span>
+          </div>
+          <div class="timeline-body">
+            <h3>MSc in Artificial Intelligence</h3>
+            <p class="timeline-org">KU Leuven</p>
+            <p>A full master's focused on artificial intelligence, right as generative AI rewrote what the field could ship.</p>
+          </div>
+        </li>
+        <li class="timeline-item timeline-now reveal">
+          <div class="timeline-meta">
+            <span class="timeline-years">Feb 2024 to now</span>
+            <span class="timeline-place">Brussels</span>
+          </div>
+          <div class="timeline-body">
+            <h3>Cloud Solution Architect, Data &amp; AI</h3>
+            <p class="timeline-org">Microsoft, Brussels</p>
+            <p>
+              Joined as an intern, converted to full-time. Nearly three years
+              designing Azure infrastructure and AI solutions for public-sector
+              and enterprise clients, from border systems to secure generative AI.
+            </p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
+    <!-- ================= ARCHIVE ================= -->
+    <section class="section section-alt" id="archive" aria-labelledby="archive-title">
+      <div class="section-head reveal">
+        <p class="section-kicker">04 · University archive</p>
+        <h2 id="archive-title">Earlier work, <em>still worth a look</em></h2>
+        <p class="section-intro">
+          Projects from my student years that I still like. Data stories,
+          satellite imagery, particle physics and a metro network. Every link
+          below works, I checked.
+        </p>
+      </div>
 
-				<div class="single-recent-blog col-lg-5 col-md-6 mt-5">
-					<div class="thumb">
-						<a href="https://metro-kyiv.herokuapp.com/" target="_blank">
-							<img class="f-img img-fluid" height="200" src="img/metro.png" alt="">
-						</a>
-					</div>
-					<div class="bottom d-flex justify-content-between align-items-center flex-wrap">
+      <div class="archive-grid">
+        <article class="archive-card reveal">
+          <a class="archive-media" href="https://mateo762.github.io/ada-project/" aria-label="Open Behind the Silver Screen data story">
+            <img src="img/scarlett.jpg" alt="Film still used in the Behind the Silver Screen data story" loading="lazy">
+          </a>
+          <div class="archive-body">
+            <p class="archive-meta">EPFL data story · Dec 2022</p>
+            <h3>Behind the Silver Screen</h3>
+            <p>
+              Gender inequality in the film industry, told with data: the
+              Smurfette principle, and how female character representation
+              compares with popularity and the roles women actually get.
+            </p>
+            <p class="archive-links"><a href="https://mateo762.github.io/ada-project/">Read the data story <span aria-hidden="true">→</span></a></p>
+          </div>
+        </article>
 
-						<div class="meta">
-							Jun, 2021
-						</div>
-					</div>
-					<a href="https://metro-kyiv.herokuapp.com/" target="_blank">
-						<h4>Optimizing Metro Routes using A* Algorithm: A NodeJS Implementation with Interactive User
-							Interface</h4>
-					</a>
-					<p>
-						This project involves implementing the A* algorithm to find the optimal path between two metro
-						stations in the Kyiv metro system, based on both the distance and the number of transfers
-						required. The project was implemented using NodeJS and includes an interactive user interface
-						that allows the user to select the two stations they want to calculate the optimal route for.
-					</p>
-					<div class="d-md-none text-center">
-							<a href="https://github.com/mateo762/shortest-path-metro-kyiv" target="_blank"
-								class="primary-btn text-uppercase">View code</a>
-					</div>
-				</div>
-			</div>
-			<div class="d-none d-md-block">
-				<div class="row justify-content-between">
-					<div class="single-recent-blog col-lg-5 col-md-6">
-						<a href="https://github.com/mateo762/logistic-regression-higgs-boson" target="_blank"
-							class="primary-btn text-uppercase">View code</a>
-					</div>
-					<div class="single-recent-blog col-lg-5 col-md-6">
-						<a href="https://github.com/mateo762/shortest-path-metro-kyiv" target="_blank"
-							class="primary-btn text-uppercase">View code</a>
-					</div>
-				</div>
-			</div>
-		</div>
-	</section>
-	<!-- end recent-blog Area -->
+        <article class="archive-card reveal">
+          <a class="archive-media" href="https://github.com/mateo762/unet-road-segmentation" aria-label="Open the U-Net road segmentation repository">
+            <img src="img/satImage_097.png" alt="Satellite image tile used for road segmentation" loading="lazy">
+          </a>
+          <div class="archive-body">
+            <p class="archive-meta">Deep learning · Dec 2022 · 94.5% test accuracy</p>
+            <h3>U-Net road segmentation</h3>
+            <p>
+              Finding roads in satellite imagery with a U-Net convolutional
+              network, reaching 94.5% accuracy on the test set.
+            </p>
+            <p class="archive-links">
+              <a href="https://github.com/mateo762/unet-road-segmentation">Code</a>
+              <a href="https://mateo762.github.io/reports/ReportRoads.pdf">Report (PDF)</a>
+            </p>
+          </div>
+        </article>
 
+        <article class="archive-card reveal">
+          <a class="archive-media" href="https://github.com/mateo762/logistic-regression-higgs-boson" aria-label="Open the Higgs boson logistic regression repository">
+            <img src="img/higgsboson.png" alt="Illustration of a Higgs boson particle collision event" loading="lazy">
+          </a>
+          <div class="archive-body">
+            <p class="archive-meta">Machine learning · Oct 2022 · 250,000 samples · 79% accuracy</p>
+            <h3>Hunting the Higgs boson</h3>
+            <p>
+              Regularized logistic regression to detect Higgs boson events in
+              CERN collision data: 250,000 samples, 79% accuracy, built from
+              scratch rather than borrowed from a library.
+            </p>
+            <p class="archive-links">
+              <a href="https://github.com/mateo762/logistic-regression-higgs-boson">Code</a>
+              <a href="https://mateo762.github.io/reports/ReportHiggs.pdf">Report (PDF)</a>
+            </p>
+          </div>
+        </article>
 
+        <article class="archive-card reveal">
+          <a class="archive-media" href="https://github.com/mateo762/shortest-path-metro-kyiv" aria-label="Open the Kyiv metro route optimisation repository">
+            <img src="img/metro.png" alt="Kyiv metro map used for route optimisation" loading="lazy">
+          </a>
+          <div class="archive-body">
+            <p class="archive-meta">Algorithms · Jun 2021</p>
+            <h3>Kyiv metro route optimisation</h3>
+            <p>
+              Shortest routes across the Kyiv metro with the A* search
+              algorithm and an interactive NodeJS interface. The old hosted
+              demo is gone, the code lives on.
+            </p>
+            <p class="archive-links"><a href="https://github.com/mateo762/shortest-path-metro-kyiv">Code <span aria-hidden="true">→</span></a></p>
+          </div>
+        </article>
 
-	<hr>
-	<!-- Start price Area -->
-	<section class="price-area section-gap">
-		<div id="platforms" class="container">
-			<div class="row d-flex justify-content-center">
+        <article class="archive-card archive-card-text reveal">
+          <div class="archive-body">
+            <p class="archive-meta">Blog post · 2024</p>
+            <h3>Creating a ChatBot using Prompt Engineering</h3>
+            <p>
+              A hands-on write-up on building a chatbot through prompt
+              engineering: what works, what breaks, and how to steer a model
+              with words alone.
+            </p>
+            <p class="archive-links"><a href="https://mateo762.github.io/creating-a-chatbot-using-prompt-engineering">Read the post <span aria-hidden="true">→</span></a></p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-				<div class="menu-content pb-20 col-lg-8">
-					<div class="title text-center">
-						<h1 class="mb-10">Other Platforms</h1>
+    <!-- ================= SKILLS ================= -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-head reveal">
+        <p class="section-kicker">05 · Skills and languages</p>
+        <h2 id="skills-title">The toolbox</h2>
+        <p class="section-intro">Filter by category, or just scan. Everything here is something I have used in production or research, not a keyword salad.</p>
+      </div>
 
-					</div>
-				</div>
-			</div>
-			<div class="row">
-				<div class="col-lg-6 col-md-6 single-price">
-					<a href="https://github.com/mateo762" target="_blank">
-						<div class="top-part">
-							<img src="img/github.jpg" height=300 width=300>
-							<h4>GitHub</h4>
-							<p class="mt-10">My base-of-operations for all things code.</p>
-						</div>
-					</a>
+      <div class="skill-filters reveal" role="group" aria-label="Filter skills by category">
+        <button type="button" class="skill-filter is-active" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="skill-filter" data-filter="cloud" aria-pressed="false">Cloud and platform</button>
+        <button type="button" class="skill-filter" data-filter="ai" aria-pressed="false">AI</button>
+        <button type="button" class="skill-filter" data-filter="security" aria-pressed="false">Security</button>
+        <button type="button" class="skill-filter" data-filter="code" aria-pressed="false">Languages and code</button>
+      </div>
 
+      <ul class="skill-chips reveal" id="skill-chips">
+        <li data-cat="cloud">Microsoft Azure</li>
+        <li data-cat="cloud">Hybrid cloud</li>
+        <li data-cat="cloud">Terraform</li>
+        <li data-cat="cloud">Kubernetes</li>
+        <li data-cat="cloud">Virtual machines</li>
+        <li data-cat="cloud">Deployment automation</li>
+        <li data-cat="ai">Azure AI Foundry</li>
+        <li data-cat="ai">Generative AI</li>
+        <li data-cat="ai">RAG with document-level access control</li>
+        <li data-cat="ai">Azure AI services</li>
+        <li data-cat="ai">Machine learning</li>
+        <li data-cat="security">Managed Identities</li>
+        <li data-cat="security">Identity-based access control</li>
+        <li data-cat="security">Secure architectures for sensitive data</li>
+        <li data-cat="code">Python</li>
+        <li data-cat="code">SQL</li>
+        <li data-cat="code">Java</li>
+        <li data-cat="code">JavaScript</li>
+        <li data-cat="code">R</li>
+        <li data-cat="code">MATLAB</li>
+      </ul>
 
-				</div>
-				<div class="col-lg-6 col-md-6 single-price">
-					<a href="https://www.linkedin.com/in/mateo-echeverry-62a56b42/" target="_blank">
-						<div class="top-part">
-							<img src="img/linkedin.png" height=300 width=300>
-							<h4>Linkedln</h4>
-							<p class="mt-10">Let's connect! </p>
-						</div>
-					</a>
+      <div class="languages reveal">
+        <h3>Languages I work in</h3>
+        <ul class="language-list">
+          <li><span class="language-name">Spanish</span><span class="language-level">Native</span><span class="language-bar" aria-hidden="true"><span style="--fill:100%"></span></span></li>
+          <li><span class="language-name">French</span><span class="language-level">Native</span><span class="language-bar" aria-hidden="true"><span style="--fill:100%"></span></span></li>
+          <li><span class="language-name">English</span><span class="language-level">C1</span><span class="language-bar" aria-hidden="true"><span style="--fill:88%"></span></span></li>
+          <li><span class="language-name">Italian</span><span class="language-level">B2</span><span class="language-bar" aria-hidden="true"><span style="--fill:68%"></span></span></li>
+        </ul>
+      </div>
+    </section>
 
+    <!-- ================= CONTACT ================= -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner reveal">
+        <p class="section-kicker">06 · Contact</p>
+        <h2 id="contact-title">Building something that <em>has to be right?</em></h2>
+        <p class="contact-lede">
+          Secure AI, Azure architecture, or a workshop for your team. The
+          fastest way to reach me is email, in Spanish, French or English.
+        </p>
+        <a class="contact-email" href="mailto:mateo.echeverryhoyos@gmail.com">mateo.echeverryhoyos@gmail.com</a>
+        <ul class="contact-links">
+          <li><a href="https://github.com/mateo762">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/mateo-echeverry-62a56b42/">LinkedIn</a></li>
+          <li><a href="https://www.upwork.com/freelancers/~01883c6ce136383e22">Upwork</a></li>
+          <li><a href="https://mateo762.github.io/ai-demos/">Live demos</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-				</div>
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Mateo Echeverry Hoyos · Brussels, Belgium</p>
+    <p class="footer-note">Built by hand with plain HTML, CSS and JavaScript. No trackers, no cookies.</p>
+    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
 
-
-			</div>
-		</div>
-	</section>
-	<!-- End price Area -->
-
-
-	<!-- start footer Area -->
-	<footer class="footer-area section-gap">
-		<div class="container">
-			<div class="row text-center">
-				<div class="single-footer-widget">
-					<h4>About This Page</h4>
-					<p class="footer-text">
-						This website was coded in HTML, CSS, and Javascript based on a theme from Colorlib. It is hosted
-						on a LAMP server from DigitalOcean. The code can be found <a
-							href="https://github.com/harrisonjansma/cv-website" target="_blank"> here.</a>
-					</p>
-					<p class="footer-text">
-						<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-						Copyright &copy;
-						<script>document.write(new Date().getFullYear());</script> All rights reserved | This template
-						is made with <i class="fa fa-heart-o" aria-hidden="true"></i> by <a href="https://colorlib.com"
-							target="_blank">Colorlib</a>
-						<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-					</p>
-				</div>
-	</footer>
-	<!-- End footer Area -->
-
-
-	<script src="js/vendor/jquery-2.2.4.min.js"></script>
-	<script src="js/popper.min.js"></script>
-	<script src="js/vendor/bootstrap.min.js"></script>
-	<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBhOdIF3Y9382fqJYt5I_sswSrEw5eihAA"></script>
-	<script src="js/easing.min.js"></script>
-	<script src="js/hoverIntent.js"></script>
-	<script src="js/superfish.min.js"></script>
-	<script src="js/jquery.ajaxchimp.min.js"></script>
-	<script src="js/jquery.magnific-popup.min.js"></script>
-	<script src="js/jquery.tabs.min.js"></script>
-	<script src="js/jquery.nice-select.min.js"></script>
-	<script src="js/isotope.pkgd.min.js"></script>
-	<script src="js/waypoints.min.js"></script>
-	<script src="js/jquery.counterup.min.js"></script>
-	<script src="js/simple-skillbar.js"></script>
-	<script src="js/owl.carousel.min.js"></script>
-	<script src="js/mail-script.js"></script>
-	<script src="js/scroll.js"></script>
-	<script src="js/main.js"></script>
+  <script src="app.js" defer></script>
 </body>
-
 </html>
